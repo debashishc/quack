@@ -19,6 +19,9 @@ dev = [
     "pre-commit",
     "ruff",
 ]
+bench = [
+    "modal",
+]
 
 [tool.setuptools.packages.find]
 where = ["."]
